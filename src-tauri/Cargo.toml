@@ -1,6 +1,6 @@
 [package]
 name = "quantum-chess"
-version = "0.1.0"
+version = "0.1.7"
 description = "Quantum Chess"
 authors = ["Quantum Billing LLC"]
 edition = "2021"
