@@ -1,0 +1,20 @@
+Quantum Chess 3D is a beautiful, fully offline chess game with a real 3D board and a professionally sculpted Staunton piece set.
+
+♞ PLAY THE COMPUTER
+Challenge Stockfish, one of the strongest chess engines in the world, running right on your device. Or play a friend on the same phone or tablet with two-player mode.
+
+♛ STUNNING 3D PIECES
+A carved horse-head knight, slit bishop mitre, crenellated rook, pearl-crowned queen and cross-topped king. Switch between four finishes:
+• Ebony: glossy ebony and golden boxwood on a maple and mahogany board
+• Wood: satin boxwood and dark ebony
+• Marble: veined white and dark stone
+• Classic: plain white and black
+
+♜ MADE FOR COMFORTABLE PLAY
+• Tap a piece, then a highlighted square to move
+• Undo, reset, flip the board and zoom in or out
+• Move list and clear status messages
+• Works on phones, tablets and Chromebooks
+
+♚ PRIVATE AND OFFLINE
+No ads, no in-app purchases, no accounts and no data collection. Play anywhere, even in airplane mode.

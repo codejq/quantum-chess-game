@@ -99,6 +99,9 @@ jobs:
             npm run tauri -- android init
           fi
 
+      - name: Apply app icons to Android project
+        run: cp -R src-tauri/icons/android/. src-tauri/gen/android/app/src/main/res/
+
       - name: Configure Android release signing
         run: |
           cd src-tauri/gen/android
