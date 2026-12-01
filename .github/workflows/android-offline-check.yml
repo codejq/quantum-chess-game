@@ -1,0 +1,43 @@
+# Installs a released Android APK on an emulator with the network switched off
+# before first launch, and captures screenshots to prove offline play.
+name: Android offline check
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag whose APK to test (e.g. v0.1.8)'
+        required: true
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - name: Download release APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out
+          gh release download "${{ inputs.tag }}" -R "${{ github.repository }}" -p '*.apk' -D out
+          ls -la out
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash tools/android_offline_check.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: offline-screenshots
+          path: screenshots/
