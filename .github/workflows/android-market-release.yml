@@ -196,7 +196,7 @@ jobs:
           serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_JSON_KEY }}
           packageName: com.quantumbilling.quantumchess
           releaseFiles: release/android/*.aab
-          track: internal
+          track: production
           status: completed
 
       - name: Remove keystore
