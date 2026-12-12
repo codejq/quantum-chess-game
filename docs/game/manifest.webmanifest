@@ -1,6 +1,6 @@
 {
-  "name": "Quantum Chess",
-  "short_name": "Quantum Chess",
+  "name": "Quantum Billing Chess 3D",
+  "short_name": "QB Chess 3D",
   "description": "Offline 3D chess against Stockfish by Quantum Billing LLC.",
   "id": "./",
   "start_url": "./",
