@@ -114,8 +114,8 @@ jobs:
           KS_PATH="$GITHUB_WORKSPACE/fdroid-work/keystore.jks"
           cat > fdroid-work/config.yml << EOF
           repo_url: "${REPO_URL}"
-          repo_name: "Quantum Chess"
-          repo_description: "Quantum Chess - offline 3D chess game"
+          repo_name: "Quantum Billing Chess 3D"
+          repo_description: "Quantum Billing Chess 3D - offline 3D chess game"
           archive_older: 5
           keystore: "${KS_PATH}"
           keystorepass: "${FDROID_KEYSTORE_PASS_EFFECTIVE}"
@@ -134,10 +134,10 @@ jobs:
           WebSite: https://qb-solutions.us/
           SourceCode: https://github.com/${{ github.repository }}
           IssueTracker: https://github.com/${{ github.repository }}/issues
-          Name: Quantum Chess
+          Name: Quantum Billing Chess 3D
           Summary: Offline 3D chess game
           Description: |-
-            Quantum Chess is an offline 3D chess game
+            Quantum Billing Chess 3D is an offline 3D chess game
             by Quantum Billing LLC. It supports single-player and simultaneous
             two-player play, touch, mouse, keyboard, localized UI, score memory,
             avatar customization, and replay-friendly seeded levels.
@@ -220,9 +220,9 @@ jobs:
           IssueTracker: https://github.com/${{ github.repository }}/issues
           Changelog: https://github.com/${{ github.repository }}/releases
 
-          AutoName: Quantum Chess
+          AutoName: Quantum Billing Chess 3D
           Description: |-
-            Quantum Chess is an offline 3D chess game
+            Quantum Billing Chess 3D is an offline 3D chess game
             by Quantum Billing LLC. It supports single-player and simultaneous
             two-player play, touch, mouse, keyboard, localized UI, score memory,
             avatar customization, replay-friendly seeded levels, and an LLM
@@ -304,7 +304,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "Official F-Droid metadata branch is already up-to-date."
           else
-            git commit -m "Add Quantum Chess"
+            git commit -m "Add Quantum Billing Chess 3D"
           fi
 
           git push -f origin "$BRANCH"
@@ -328,8 +328,8 @@ jobs:
             --data-urlencode "source_branch=${BRANCH}" \
             --data-urlencode "target_branch=master" \
             --data-urlencode "target_project_id=${TARGET_ID}" \
-            --data-urlencode "title=Add Quantum Chess" \
-            --data-urlencode "description=Adds Quantum Chess, an offline 3D chess game by Quantum Billing LLC." \
+            --data-urlencode "title=Add Quantum Billing Chess 3D" \
+            --data-urlencode "description=Adds Quantum Billing Chess 3D, an offline 3D chess game by Quantum Billing LLC." \
             "https://gitlab.com/api/v4/projects/${ENCODED_FORK}/merge_requests")
           MR_STATUS=$(printf '%s' "$MR_RESPONSE" | tail -n 1)
           MR_BODY=$(printf '%s' "$MR_RESPONSE" | sed '$d')

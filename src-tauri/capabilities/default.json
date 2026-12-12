@@ -1,7 +1,7 @@
 {
   "$schema": "../gen/schemas/desktop-schema.json",
   "identifier": "default",
-  "description": "Default permissions for Quantum Chess",
+  "description": "Default permissions for Quantum Billing Chess 3D",
   "windows": ["main"],
   "permissions": ["core:default"]
 }

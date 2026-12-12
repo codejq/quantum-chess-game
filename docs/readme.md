@@ -1,12 +1,12 @@
-# Quantum Chess Game
+# Quantum Billing Chess 3D
 
-Quantum Chess Game is a browser-based 3D chess project credited to [Quantum Billing LLC](https://qb-solutions.us/). The game uses Three.js for the board, pieces, camera, lighting, animation, and player interaction.
+Quantum Billing Chess 3D is a browser-based 3D chess project credited to [Quantum Billing LLC](https://qb-solutions.us/). The game uses Three.js for the board, pieces, camera, lighting, animation, and player interaction.
 
 The Android package id and iOS bundle id are `com.quantumbilling.quantumchess`.
 
 The game supports LLM-driven play through `window.quantumChessAgent`, which lets an LLM observe the board, inspect legal moves, and submit moves using coordinate or SAN notation.
 
-![Quantum Chess gameplay screenshot](screen.png)
+![Quantum Billing Chess 3D gameplay screenshot](screen.png)
 
 ## Goal
 

@@ -1,4 +1,4 @@
-Quantum Chess 3D is a beautiful, fully offline chess game with a real 3D board and a professionally sculpted Staunton piece set.
+Quantum Billing Chess 3D is a beautiful, fully offline chess game with a real 3D board and a professionally sculpted Staunton piece set.
 
 ♞ PLAY THE COMPUTER
 Challenge Stockfish, one of the strongest chess engines in the world, running right on your device. Or play a friend on the same phone or tablet with two-player mode.

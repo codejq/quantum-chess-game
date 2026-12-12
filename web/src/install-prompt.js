@@ -38,7 +38,7 @@ function showPopup() {
     <div class="install-card">
       <img class="install-icon" src="./icons/icon-192.png" alt="" width="56" height="56" />
       <div class="install-text">
-        <h2 id="install-popup-title">Install Quantum Chess</h2>
+        <h2 id="install-popup-title">Install Quantum Billing Chess 3D</h2>
         <p class="install-lead">Add the game to your home screen to play full screen, even offline.</p>
         <p class="install-steps" hidden></p>
       </div>

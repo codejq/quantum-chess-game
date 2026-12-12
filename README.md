@@ -1,6 +1,6 @@
-# Quantum Chess Game
+# Quantum Billing Chess 3D
 
-Quantum Chess Game is an offline 3D chess game credited to [Quantum Billing LLC](https://qb-solutions.us/).
+Quantum Billing Chess 3D is an offline 3D chess game credited to [Quantum Billing LLC](https://qb-solutions.us/).
 
 The game is built with Three.js, `chess.js`, Stockfish, Vite, and Tauri v2. It supports browser play, desktop builds, Android, iOS project generation, Stockfish computer play, and LLM-driven play through a browser agent API.
 
@@ -8,13 +8,13 @@ The Android package id and iOS bundle id are `com.quantumbilling.quantumchess`.
 
 ## Play Online
 
-**[▶ Play Quantum Chess in your browser](https://codejq.github.io/quantum-chess-game/game/)**. There's nothing to install: pick a white piece, choose a highlighted square, and play against Stockfish.
+**[▶ Play Quantum Billing Chess 3D in your browser](https://codejq.github.io/quantum-chess-game/game/)**. There's nothing to install: pick a white piece, choose a highlighted square, and play against Stockfish.
 
 The project website is at [codejq.github.io/quantum-chess-game](https://codejq.github.io/quantum-chess-game/), with downloads for desktop and Android.
 
 On a phone or tablet, the game offers to install itself a few seconds after it opens. The pop-up has **Install**, **Later** (asks again after 3 days) and **No thanks** (never asks again). On Android, Install opens the browser's install dialog; on iPhone and iPad it shows the "Share → Add to Home Screen" steps. The installed game runs full screen and keeps working offline. The pop-up never appears on desktop, inside the installed game, or in the native Android and desktop apps.
 
-[![Quantum Chess gameplay screenshot](docs/screen.png)](https://codejq.github.io/quantum-chess-game/game/)
+[![Quantum Billing Chess 3D gameplay screenshot](docs/screen.png)](https://codejq.github.io/quantum-chess-game/game/)
 
 ## Chess Pieces
 
@@ -47,7 +47,7 @@ npm run tauri:build
 
 ## Company Credit
 
-Quantum Chess Game is credited to [Quantum Billing LLC](https://qb-solutions.us/).
+Quantum Billing Chess 3D is credited to [Quantum Billing LLC](https://qb-solutions.us/).
 
 The 3D chess pieces are from [Chess Set](https://polyhaven.com/a/chess_set) by Riley Queen on Poly Haven, released under CC0. `web/public/models/staunton-pieces.glb` keeps only one mesh per piece type and the normal map; `web/public/models/marble/` holds the set's piece textures.
 

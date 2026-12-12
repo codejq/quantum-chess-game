@@ -13,5 +13,5 @@ pub fn run() {
     tauri::Builder::default()
         .invoke_handler(tauri::generate_handler![platform_info, close_window])
         .run(tauri::generate_context!())
-        .expect("error while running Quantum Chess");
+        .expect("error while running Quantum Billing Chess 3D");
 }
